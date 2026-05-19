@@ -3,7 +3,7 @@
 
 Name:           v4l-utils
 Version:        1.20.0
-Release:        5%{?dist}_1
+Release:        6%{?dist}
 Summary:        Utilities for video4linux and DVB devices
 # libdvbv5, dvbv5 utils, ir-keytable and v4l2-sysfs-path are GPLv2 only
 License:        GPLv2+ and GPLv2
@@ -205,10 +205,9 @@ desktop-file-validate $RPM_BUILD_ROOT%{_datadir}/applications/qv4l2.desktop
 
 
 %changelog
-* Fti Dec 12 2025 Tomas Pelka <tpelka@redhat.com> - 1.20.0-5_1
+* Thu Dec 11 2025 Tomas Pelka <tpelka@redhat.com> - 1.20.0-6
 - Rebuilt for CRB inclusion
-  Resolves: RHEL-135533
-
+  Resolves: RHEL-135108
 
 * Tue Aug 10 2021 Mohan Boddu <mboddu@redhat.com> - 1.20.0-5
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
