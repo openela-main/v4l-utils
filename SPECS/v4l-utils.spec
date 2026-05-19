@@ -6,7 +6,7 @@
 Name:           v4l-utils
 
 Version:        1.26.1
-Release:        4%{?dist}
+Release:        5%{?dist}
 Summary:        Utilities for video4linux and DVB devices
 # libdvbv5, dvbv5 utils, ir-keytable are GPL-2.0-only
 # e.g. utils/cec-follower/cec-follower.cpp is (GPL-2.0-only OR BSD-3-Clause) 
@@ -239,6 +239,10 @@ desktop-file-validate $RPM_BUILD_ROOT%{_datadir}/applications/qv4l2.desktop
 
 
 %changelog
+* Thu Dec 11 2025 Tomas Pelka <tpelka@redhat.com> - 1.26.1-5
+- Rebuilt for CRB inclusion
+  Resolves: RHEL-135109
+
 * Tue Oct 29 2024 Troy Dawson <tdawson@redhat.com> - 1.26.1-4
 - Bump release for October 2024 mass rebuild:
   Resolves: RHEL-64018
